@@ -1,0 +1,8 @@
+{
+    "pinch_threshold": 40,
+    "click_cooldown": 0.5,
+    "show_debug_window": false,
+    "keyboard_opacity": 0.8,
+    "keyboard_position": "bottom",
+    "custom_actions": {}
+}
